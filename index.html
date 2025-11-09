@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aposta entre Amigos</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;color-scheme:dark}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial;margin:0;background:linear-gradient(180deg,#071026 0%,#071827 100%);color:#e6eef6;padding:16px}
+    .container{max-width:900px;margin:12px auto;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{margin:0 0 8px;font-size:20px}
+    p.small{margin:6px 0 16px;color:var(--muted);font-size:13px}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:var(--card);padding:12px;border-radius:10px;flex:1;min-width:240px}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type=text], input[type=number], select{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    button{background:var(--accent);border:none;padding:8px 12px;border-radius:8px;color:#042027;font-weight:600;cursor:pointer}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:8px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+    footer{margin-top:12px;color:var(--muted);font-size:13px}
+    .danger{background:#ffb4b4;color:#4a0505}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Aposta entre Amigos</h1>
+    <p class="small">Ferramenta gratuita para apostas locais entre amigos (sem pagamentos automáticos). Use apenas para diversão.</p>
+    <div id="app"></div>
+    <footer>
+      <p>⚠️ Pagamentos reais devem ser combinados fora desta ferramenta (Pix, transferência, etc.).</p>
+    </footer>
+  </div>
+</body>
+</html>
